@@ -1,4 +1,4 @@
-# HRMS Lite
+# HRMS PROJECT
 
 A Full-Stack Human Resource Management System built with:
 
